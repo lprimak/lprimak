@@ -1,6 +1,6 @@
 ### Lenny Primak
 
-**Apache Shiro PMC Chair · Maintainer of Arquillian Drone & Graphene · Creator of Flow Logix & JStarter**
+**Apache Shiro PMC Chair · Maintainer of Arquillian Drone & Graphene · Founder of Flow Logix**
 
 - 🔐 [Apache Shiro](https://github.com/apache/shiro): PMC Chair. Java security framework for authentication, authorization, sessions and cryptography
 - 🧪 [Arquillian Drone](https://github.com/arquillian/arquillian-extension-drone) and [Arquillian Graphene](https://github.com/arquillian/arquillian-graphene): Maintainer. Browser and functional testing for Arquillian
